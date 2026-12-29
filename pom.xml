@@ -169,6 +169,12 @@ THE SOFTWARE.
       <artifactId>testcontainers</artifactId>
       <version>${testcontainer.version}</version>
       <scope>test</scope>
+      <exclusions>
+        <exclusion>
+          <groupId>com.fasterxml.jackson.core</groupId>
+          <artifactId>jackson-annotations</artifactId>
+        </exclusion>
+      </exclusions>
     </dependency>
 
     <!-- Test dependencies -->
