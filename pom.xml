@@ -110,6 +110,10 @@ THE SOFTWARE.
     </dependency>
     <dependency>
       <groupId>io.jenkins.plugins</groupId>
+      <artifactId>json-api</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.jenkins.plugins</groupId>
       <artifactId>postgresql-api</artifactId>
     </dependency>
     <dependency>
